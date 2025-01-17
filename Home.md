@@ -484,7 +484,7 @@ This function reauthenticates the currently logged in user with read permissions
 
 > [!NOTE]
 >
->  If your app asks for more than the default public profile fields and email, Facebook must review it before you release it. See [App Review(https://developers.facebook.com/docs/resp-plat-initiatives/individual-processes/app-review).]]
+>  If your app asks for more than the default public profile fields and email, Facebook must review it before you release it. See [App Review](https://developers.facebook.com/docs/resp-plat-initiatives/individual-processes/app-review).
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 

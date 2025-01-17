@@ -116,9 +116,9 @@ fb_init();
 
 > [!NOTE]
 >
->  this is a change from previous versions of the extension to be able to guarantee a correct initialisation order of the different extensions that you might use in a project.
+>  This is a change from previous versions of the extension to be able to guarantee a correct initialisation order of the different extensions that you might use in a project.
 
-In the [Create Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Object_Events.htm) we'll also initialise some variables that we'll need later as well as an [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) with the basic permissions required (more on this later) and some variables to control the different permission requests:
+In the [Create Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Object_Events.htm) we'll also initialise some variables that we'll need later as well as an [DSList](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Data_Structures/DS_Lists/DS_Lists.htm) with the basic permissions required (more on this later) and some variables to control the different permission requests:
 
 ```gml
 fb_init();
@@ -137,7 +137,7 @@ ds_list_add(fb_permissions,
 
 Once you've called that, you can then check that the Facebook Graph API has initialised correctly using the extension function [fb_ready](home#fb_ready) (in an alarm or the Step event). This will return `true` or `false`, depending on whether the Graph API is initialised or not, and can be checked before changing the room or starting the game proper. Once it returns `true`, you can then call the function to log the user in.
 
-Normally you wouldn't log the user in automatically on game start - although you *can* -  but instead have a button in the game that the user can press to log in and use Facebook. However you do it though, you'll need to call the extension function [fb_login](home#fb_login). This function requires you to supply an array with the permissions that you want to have for the user logging in.
+Normally you wouldn't log the user in automatically on game start - although you *can* -  but instead have a button in the game that the user can press to log in and use Facebook. However you do it though, you'll need to call the extension function [fb_login](home#fb_login). This function requires you to supply a DS list with the permissions that you want to have for the user logging in.
 
 > IMPORTANT
 >
@@ -373,10 +373,10 @@ A few things to note when using this function:
 * The URL you supply should link to a page related to the content being shared.
 * The dialog message will be populated using the Open Graph meta tags embedded in the header of the URL you give. An example of this would be:
 ```
-<meta property=”og:title” content=”Mesh - Fast Finger Fun!” />
-<meta property=”og:url” content=”http://www.nocturnegames.com” />
-<meta property=”og:description” content=”Mesh is a frenzied neon arcade game where quick fingers are needed to score points and combos as you try to beat your previous high scores!” />
-<meta property=”og:image” content=”https://m.gjcdn.net/screenshot-thumbnail/900x2000/334601-v3.jpg” />
+<meta property="og:title" content="Mesh - Fast Finger Fun!" />
+<meta property="og:url" content="http://www.nocturnegames.com" />
+<meta property="og:description" content="Mesh is a frenzied neon arcade game where quick fingers are needed to score points and combos as you try to beat your previous high scores!" />
+<meta property="og:image" content="https://m.gjcdn.net/screenshot-thumbnail/900x2000/334601-v3.jpg" />
 ```
 
 For more information on Open Graph meta tags, please see:
