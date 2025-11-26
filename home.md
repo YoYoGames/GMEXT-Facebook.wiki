@@ -6,7 +6,7 @@ This is the Facebook extension, which contains various functionality for Faceboo
 
 The sign-in functionality is supported on all platforms. Other functionality may not be available on all platforms.
 
-> Important
+> [!IMPORTANT]
 >
 >  Some functions of this extension take a parameter of type [DSList](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Data_Structures/DS_Lists/DS_Lists.htm). However, extension functions currently cannot accept DS list references. To fix this you can wrap the list in a function call to [real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Variable_Functions/real.htm).
 
@@ -37,6 +37,8 @@ These are the functions in the Facebook extension:
 * [fb_refresh_accesstoken](home#fb_refresh_accesstoken)
 * [fb_send_event](home#fb_send_event)
 * [fb_send_event_string](home#fb_send_event_string)
+* [fb_set_auto_log_app_events_enabled](home#fb_set_auto_log_app_events_enabled)
+* [fb_set_advertiser_id_collection_enabled](home#fb_set_advertiser_id_collection_enabled)
 
 ## Constants
 
@@ -889,6 +891,96 @@ fb_send_event_string(FACEBOOK_EVENT_NAME.ADDED_TO_WISHLIST, 123, real(_params));
 ds_list_destroy(_params);
 ```
 The code example above logs an app event. The parameters are added to a temporary [DSList](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Data_Structures/DS_Lists/DS_Lists.htm), which is destroyed after the call to the function.
+
+<br>
+
+<br>
+
+---
+
+<p align="right"><a href="#top">Back To Top</a></p>
+
+# fb_set_auto_log_app_events_enabled
+
+This function sets whether to enable automatic logging of app events.
+
+See: [Automatic App Event Logging](https://developers.facebook.com/docs/app-events/automatic-event-collection-detail/), [App Events](https://developers.facebook.com/docs/app-events/overview/)
+
+<br>
+
+**Syntax:**
+
+> ```gml
+> fb_set_auto_log_app_events_enabled(on)
+> ```
+
+|Argument|Type|Description|
+|----|----|----|
+|on|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to enable automatic logging of app events|
+
+<br>
+
+ <br>
+
+<br>
+
+**Returns:**
+
+> N/A
+
+<br>
+
+**Example:**
+
+```gml
+fb_set_auto_log_app_events_enabled(false);
+```
+The code example above disables automatic logging of app events.
+
+<br>
+
+<br>
+
+---
+
+<p align="right"><a href="#top">Back To Top</a></p>
+
+# fb_set_advertiser_id_collection_enabled
+
+This function sets whether to enable or disable the collection of advertiser IDs.
+
+See: [Disable Collection of Advertiser IDs](https://developers.facebook.com/docs/app-events/getting-started-app-events-android/#disable-advertiser-id)
+
+<br>
+
+**Syntax:**
+
+> ```gml
+> fb_set_advertiser_id_collection_enabled(on)
+> ```
+
+|Argument|Type|Description|
+|----|----|----|
+|on|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to enable the collection of advertiser IDs|
+
+<br>
+
+ <br>
+
+<br>
+
+**Returns:**
+
+> N/A
+
+<br>
+
+**Example:**
+
+```gml
+fb_set_advertiser_id_collection_enabled(false);
+```
+The code example above disables the collection of advertiser IDs.
 
 <br>
 

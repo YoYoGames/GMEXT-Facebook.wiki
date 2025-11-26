@@ -58,7 +58,7 @@ Now in GameMaker, the first thing you need to do is add the Facebook extension t
 
 ![FB_Library.png](assets/FB_Library.png)
 
-> IMPORTANT
+> [!IMPORTANT]
 >
 >  You should make sure to add all of the extensions' files.
 
@@ -139,7 +139,7 @@ Once you've called that, you can then check that the Facebook Graph API has init
 
 Normally you wouldn't log the user in automatically on game start - although you *can* -  but instead have a button in the game that the user can press to log in and use Facebook. However you do it though, you'll need to call the extension function [fb_login](home#fb_login). This function requires you to supply a DS list with the permissions that you want to have for the user logging in.
 
-> IMPORTANT
+> [!IMPORTANT]
 >
 >  You can only request the default **read** permissions with this function. If you require additional read or write permissions after logging in you will need to specifically request them (see the **Additional Permissions** section, below). Also note that if your game requires more than the `"public_profile"`, `"email"` and/or `"user_friends"` it will [require review by Facebook](https://developers.facebook.com/docs/facebook-login/review/what-is-login-review) before it can be used by people other than the game's developers.
 
@@ -237,7 +237,7 @@ In the case of our test code, we're targeting the `"/me/"` node, which means tha
 
 So, we create a DS list with the data we want to request then call the [fb_graph_request](home#fb_graph_request) function as a `"GET"` call, supplying the data.
 
-> IMPORTANT
+> [!IMPORTANT]
 >
 >  With the basic permissions, you can only request very specific data from the open graph. You can find a [list of available default requests here](https://developers.facebook.com/docs/facebook-login/permissions/v3.0#reference-default_fields).
 
