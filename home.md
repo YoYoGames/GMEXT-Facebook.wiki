@@ -87,10 +87,6 @@ This function operates asynchronously, which means that it does not immediately 
 
 <br>
 
- <br>
-
-<br>
-
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -100,6 +96,8 @@ This function operates asynchronously, which means that it does not immediately 
 **Triggers:**
 
 > [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+
+
 
 |Key|Type|Description|
 |----|----|----|
@@ -153,7 +151,6 @@ If the status equals `"success"`, the access token as well as the permissions ar
 
 <br>
 
-<br>
 
 ---
 
@@ -181,10 +178,6 @@ OAuth authentication is supported on all platforms and can be used as an alterna
 
 <br>
 
- <br>
-
-<br>
-
 **Returns:**
 
 > N/A
@@ -197,7 +190,6 @@ See the OAuth section of the [Login Guide](guide_login) page for a detailed code
 
 <br>
 
-<br>
 
 ---
 
@@ -217,17 +209,12 @@ This function logs out of Facebook.
 
 <br>
 
- <br>
-
-<br>
-
 **Returns:**
 
 > N/A
 
 <br>
 
-<br>
 
 ---
 
@@ -254,10 +241,6 @@ This status can be one of the following values:
 
 <br>
 
- <br>
-
-<br>
-
 **Returns:**
 
 > [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
@@ -274,7 +257,6 @@ The above code requests the login status and outputs it in a debug message.
 
 <br>
 
-<br>
 
 ---
 
@@ -306,10 +288,6 @@ This function operates asynchronously, which means that it does not immediately 
 
 <br>
 
- <br>
-
-<br>
-
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -319,6 +297,8 @@ This function operates asynchronously, which means that it does not immediately 
 **Triggers:**
 
 > [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+
+
 
 |Key|Type|Description|
 |----|----|----|
@@ -339,7 +319,6 @@ The code above gets the current user's friends.
 
 <br>
 
-<br>
 
 ---
 
@@ -367,10 +346,6 @@ This function operates asynchronously, which means that it does not immediately 
 
 <br>
 
- <br>
-
-<br>
-
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -380,6 +355,8 @@ This function operates asynchronously, which means that it does not immediately 
 **Triggers:**
 
 > [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+
+
 
 |Key|Type|Description|
 |----|----|----|
@@ -400,7 +377,6 @@ The code above brings up a share dialog to share the given URL.
 
 <br>
 
-<br>
 
 ---
 
@@ -424,10 +400,6 @@ This functions checks if the given permission is present in the current [access 
 
 <br>
 
- <br>
-
-<br>
-
 **Returns:**
 
 > [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -445,7 +417,6 @@ if(!fb_check_permission("user_likes"))
 
 <br>
 
-<br>
 
 ---
 
@@ -467,17 +438,12 @@ If no access token exists an empty string `""` is returned.
 
 <br>
 
- <br>
-
-<br>
-
 **Returns:**
 
 > [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 
-<br>
 
 ---
 
@@ -507,10 +473,6 @@ This function operates asynchronously, which means that it does not immediately 
 
 <br>
 
- <br>
-
-<br>
-
 **Returns:**
 
 > N/A
@@ -520,6 +482,8 @@ This function operates asynchronously, which means that it does not immediately 
 **Triggers:**
 
 > [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+
+
 
 |Key|Type|Description|
 |----|----|----|
@@ -546,7 +510,6 @@ The code above creates a [DSList](https://manual.gamemaker.io/monthly/en/GameMak
 
 <br>
 
-<br>
 
 ---
 
@@ -576,10 +539,6 @@ This function operates asynchronously, which means that it does not immediately 
 
 <br>
 
- <br>
-
-<br>
-
 **Returns:**
 
 > N/A
@@ -589,6 +548,8 @@ This function operates asynchronously, which means that it does not immediately 
 **Triggers:**
 
 > [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+
+
 
 |Key|Type|Description|
 |----|----|----|
@@ -611,7 +572,6 @@ The code above creates a [DSList](https://manual.gamemaker.io/monthly/en/GameMak
 
 <br>
 
-<br>
 
 ---
 
@@ -635,17 +595,12 @@ If no valid user ID was found, an empty string `""` is returned.
 
 <br>
 
- <br>
-
-<br>
-
 **Returns:**
 
 > [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 
-<br>
 
 ---
 
@@ -662,10 +617,6 @@ This function returns if the extension has been initialised. See [fb_init](home#
 > ```gml
 > fb_ready()
 > ```
-
-<br>
-
- <br>
 
 <br>
 
@@ -688,7 +639,6 @@ If code execution reaches the next line, calls to the `fb_*` functions can be ma
 
 <br>
 
-<br>
 
 ---
 
@@ -712,10 +662,6 @@ This function initialises the Facebook extension.
 
 <br>
 
- <br>
-
-<br>
-
 **Returns:**
 
 > N/A
@@ -730,7 +676,6 @@ fb_init();
 
 <br>
 
-<br>
 
 ---
 
@@ -752,10 +697,6 @@ This function operates asynchronously, which means that it does not immediately 
 
 <br>
 
- <br>
-
-<br>
-
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -765,6 +706,8 @@ This function operates asynchronously, which means that it does not immediately 
 **Triggers:**
 
 > [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+
+
 
 |Key|Type|Description|
 |----|----|----|
@@ -783,7 +726,6 @@ fb_refresh_accesstoken();
 
 <br>
 
-<br>
 
 ---
 
@@ -813,10 +755,6 @@ See: [App Events](https://developers.facebook.com/docs/app-events/overview/)
 
 <br>
 
- <br>
-
-<br>
-
 **Returns:**
 
 > N/A
@@ -839,7 +777,6 @@ The code above first creates a [DSList](https://manual.gamemaker.io/monthly/en/G
 
 <br>
 
-<br>
 
 ---
 
@@ -867,10 +804,6 @@ See: [App Events](https://developers.facebook.com/docs/app-events/overview/)
 
 <br>
 
- <br>
-
-<br>
-
 **Returns:**
 
 > N/A
@@ -894,7 +827,6 @@ The code example above logs an app event. The parameters are added to a temporar
 
 <br>
 
-<br>
 
 ---
 
@@ -920,10 +852,6 @@ See: [Automatic App Event Logging](https://developers.facebook.com/docs/app-even
 
 <br>
 
- <br>
-
-<br>
-
 **Returns:**
 
 > N/A
@@ -939,7 +867,6 @@ The code example above disables automatic logging of app events.
 
 <br>
 
-<br>
 
 ---
 
@@ -965,10 +892,6 @@ See: [Disable Collection of Advertiser IDs](https://developers.facebook.com/docs
 
 <br>
 
- <br>
-
-<br>
-
 **Returns:**
 
 > N/A
@@ -984,7 +907,6 @@ The code example above disables the collection of advertiser IDs.
 
 <br>
 
-<br>
 
 ---
 
@@ -1013,6 +935,7 @@ This set of constants represents the possible event parameter types.
 |`FacebookExtension2_PARAM_SUCCESS`|Parameter key used to specify whether the activity being logged about was successful or not. `EVENT_PARAM_VALUE_YES` and `EVENT_PARAM_VALUE_NO` are good canonical values to use for this parameter.|
 
 <br>
+
 
 ---
 
@@ -1046,6 +969,7 @@ These constants are referenced by the following functions:
 |`FacebookExtension2_EVENT_VIEWED_CONTENT`|Log this event when the user has viewed a form of content in the app.|
 
 <br>
+
 
 ---
 
@@ -1101,6 +1025,7 @@ These constants are referenced by the following functions:
 |`PRODUCT_CATALOG_UPDATE`|Update of a product catalog item|
 
 <br>
+
 
 ---
 
@@ -1158,3 +1083,6 @@ This set of constants represents the possible built-in event parameter types.
 |`PRODUCT_APPLINK_WINDOWS_PHONE_APP_NAME`|App Link event parameter|
 
 <br>
+
+
+---
